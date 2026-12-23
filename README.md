@@ -251,15 +251,6 @@ Worked on AI-assisted applications involving:
 
 <br><br>
 
-<a href="https://leetcode.com/u/vyshnavi115/">
-  <img src="https://img.shields.io/badge/LeetCode-vyshnavi115-FFA116?style=flat-square&logo=leetcode&logoColor=white"/>
-</a>
-
-&nbsp;
-
-<a href="https://www.hackerrank.com/profile/vyshnavivuddoju">
-  <img src="https://img.shields.io/badge/HackerRank-vyshnavivuddoju-00EA64?style=flat-square&logo=hackerrank&logoColor=white"/>
-</a>
 
 <br><br>
 
