@@ -170,33 +170,6 @@ Worked on AI-assisted applications involving:
 
 
 <!-- =========================
-     PROBLEM SOLVING
-========================= -->
-
----
-
-# 🧩 Problem Solving
-
-<div align="center">
-
-<a href="https://leetcode.com/u/vyshnavi115/">
-  <img src="https://img.shields.io/badge/LeetCode-vyshnavi115-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://www.hackerrank.com/profile/vyshnavivuddoju">
-  <img src="https://img.shields.io/badge/HackerRank-vyshnavivuddoju-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<br><br>
-
-<sub>Practicing Data Structures & Algorithms and improving problem-solving skills.</sub>
-
-</div>
-
-
-<!-- =========================
      CONTRIBUTION ARCADE
 ========================= -->
 
